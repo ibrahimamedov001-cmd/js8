@@ -18,3 +18,14 @@ if (phoneNumber.startsWith("+7") && phoneNumber.length === 12) {
     }
 }
  console.log(isValidNumber("+71234567890"));
+
+
+
+//  function b(a){
+//     if (a.startsWith("+7") && a.length === 12){
+//         return true;
+//     } else{
+//         return false;}
+//         }
+//  console.log(b("+71234567890"));
+ 
